@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 14
+names: ['basketball', 'goal', 'hoop', 'op player 1', 'op player 2', 'op player 3', 'op player 5', 'player 1', 'player 2', 'player 3', 'player 4', 'player 5', 'referee', 'rim']
+
+roboflow:
+  workspace: jananis-workspace-cyevr
+  project: basketball-and-rim-ihi8y
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jananis-workspace-cyevr/basketball-and-rim-ihi8y/dataset/2
